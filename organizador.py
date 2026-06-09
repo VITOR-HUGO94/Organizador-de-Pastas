@@ -3,10 +3,6 @@ from tkinter import *
 from tkinter import ttk, filedialog, scrolledtext
 from organizador_core import organizar, DEFAULT_MAPA_EXTENSOES
 
-from pathlib import Path
-from tkinter import *
-from tkinter import ttk, filedialog, scrolledtext
-from organizador_core import organizar, DEFAULT_MAPA_EXTENSOES
 
 class OrganizadorApp:
     def __init__(self, root):
